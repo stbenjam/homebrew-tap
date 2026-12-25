@@ -3,15 +3,9 @@ class Skillsaw < Formula
 
   desc "Linter for agent skills, plugins, and AI coding assistant context"
   homepage "https://github.com/stbenjam/skillsaw"
-  url "https://files.pythonhosted.org/packages/3a/df/2385f52bee63a656d6d87b5dee33c5ba64bdb58dc77f8b7bcf6ba4e94a22/skillsaw-0.23.0.tar.gz"
-  sha256 "2aba429ff644d4f67144fb017f5eac38e78b679cde7b1be4a20cadf0bd40ce26"
+  url "https://files.pythonhosted.org/packages/a0/87/901ae47202be1bad3bd1e88445e877c95a770cb1979f334262322d5b6fee/skillsaw-0.25.0.tar.gz"
+  sha256 "b0cded7973673497b37f66c50461cc1601b8f4d149688c7495a8f527205ef748"
   license "Apache-2.0"
-
-  bottle do
-    root_url "https://github.com/stbenjam/homebrew-tap/releases/download/skillsaw-0.23.0"
-    sha256 cellar: :any, arm64_sequoia: "7946eace91b53fef307e91f5bc5fb2d35c8245bdb81282495fdd4e234da1a2f7"
-    sha256 cellar: :any, x86_64_linux:  "99bf96756fb9c0715525576c50160bc326fdbd524e1441e0c1b975edbed21b1c"
-  end
 
   depends_on "rust" => :build
   depends_on "libyaml"
@@ -23,8 +17,8 @@ class Skillsaw < Formula
   end
 
   resource "bracex" do
-    url "https://files.pythonhosted.org/packages/4d/fc/137095eb2f24ccf0b4db196abd9f5cfe74398a834af51d4bc4876e0beaf0/bracex-3.2.1.tar.gz"
-    sha256 "07a9b2100ceecc0c24afa1a1714bf8d4a6abb43d592939455f662b682ac9baa4"
+    url "https://files.pythonhosted.org/packages/e5/26/46723beea0b22496e0f7aa45652d931ee6fcbe4b50b48b9ce5a5eeb30914/bracex-3.4.tar.gz"
+    sha256 "97b698bd66691da354db9b8886070376ca7d42b104de2b520c67d251eeffbff8"
   end
 
   resource "json5" do
@@ -43,8 +37,8 @@ class Skillsaw < Formula
   end
 
   resource "markdown-it-py" do
-    url "https://files.pythonhosted.org/packages/06/ff/7841249c247aa650a76b9ee4bbaeae59370dc8bfd2f6c01f3630c35eb134/markdown_it_py-4.2.0.tar.gz"
-    sha256 "04a21681d6fbb623de53f6f364d352309d4094dd4194040a10fd51833e418d49"
+    url "https://files.pythonhosted.org/packages/d6/42/7307c420a8571c10f5a10ecc9f5cccbb433093f4ba69e03f32efb09e05e6/markdown_it_py-4.4.0.tar.gz"
+    sha256 "fd3818d620986c906b06e15cd8d2013a55fe58c948ce1fe6f2ebf926145a0503"
   end
 
   resource "mdurl" do
@@ -58,8 +52,8 @@ class Skillsaw < Formula
   end
 
   resource "pyyaml" do
-    url "https://files.pythonhosted.org/packages/05/8e/961c0007c59b8dd7729d542c61a4d537767a59645b82a0b521206e1e25c2/pyyaml-6.0.3.tar.gz"
-    sha256 "d76623373421df22fb4cf8817020cbb7ef15c725b9d5e45f17e189bfc384190f"
+    url "https://files.pythonhosted.org/packages/e8/84/61687654a726c5a28b92f74c70745ee9bf769167e0222135399fe183abbe/pyyaml-6.0.5.tar.gz"
+    sha256 "0a4ff1cc504d5eb9d6b29df2b701379809d9a98a6d30c09a0ae135feb9b3b5f4"
   end
 
   resource "referencing" do
@@ -78,8 +72,8 @@ class Skillsaw < Formula
   end
 
   resource "wcmatch" do
-    url "https://files.pythonhosted.org/packages/bd/07/b7a9162a804bc0f7d03fe84c93e374d3e1c4d828043d5f9b797f7d4e30e0/wcmatch-11.2.tar.gz"
-    sha256 "1605bde546fbde4c063628c7d89eda486909fd4337e51d73a873987fbcb2554c"
+    url "https://files.pythonhosted.org/packages/73/4d/175fe4afa45e3dbdfdb7fb261f46b8061233e11f0251c09a3d08f14a0cf2/wcmatch-13.0.2.tar.gz"
+    sha256 "d11f6f1990fdd1e789228af4149ad7967ba9cd8a1c94a2aba9fa7d68afdb12c2"
   end
 
   def install
