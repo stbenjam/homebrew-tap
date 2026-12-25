@@ -7,6 +7,12 @@ class Skillsaw < Formula
   sha256 "b0cded7973673497b37f66c50461cc1601b8f4d149688c7495a8f527205ef748"
   license "Apache-2.0"
 
+  bottle do
+    root_url "https://github.com/stbenjam/homebrew-tap/releases/download/skillsaw-0.25.0"
+    sha256 cellar: :any, arm64_sequoia: "51d5ec3e1f721a8d8370584cb57712484d979f83648946a709b1c7bbeb710cb3"
+    sha256 cellar: :any, x86_64_linux:  "e4f4d3b85e334d0a04f5399e83d5d1889cdbf5ba7713c7be5de4a57927281bff"
+  end
+
   depends_on "rust" => :build
   depends_on "libyaml"
   depends_on "python@3.14"
